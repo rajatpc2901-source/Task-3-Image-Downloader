@@ -1,3 +1,4 @@
+
 # Task 3: Image Downloader Utility
 
 ## Project Description
@@ -20,7 +21,7 @@ The program also handles invalid URLs, HTTP errors, and non-image responses.
 - Visual Studio Code
 
 ## Project Structure
-```text
+````text
 Task-3-Image-Downloader/
 
 -- main.py
@@ -29,7 +30,7 @@ Task-3-Image-Downloader/
 -- README.md
 -- downloads/
 -- screenshots/
-```
+````
 
 ## Installation
 
@@ -37,7 +38,7 @@ Install the required library using:
 
 ```bash
 pip install -r requirements.txt
-```
+````
 
 ## How to Run
 
@@ -47,7 +48,7 @@ pip install -r requirements.txt
 
 bash
 python main.py
-```
+
 
 4. Downloaded images will be saved in the `downloads` folder.
 
@@ -62,3 +63,4 @@ The program displays download success messages, HTTP status codes, skipped URLs,
 
 ## Author
 Rajat Yadav
+
